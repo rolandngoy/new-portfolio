@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>TrackAI Case Study | Roland</title>
+  <title>Case Studies | Roland</title>
   <!-- PLACEHOLDER: add your last name to the title and description if you want it in search results -->
-  <meta name="description" content="How Roland designed and built TrackAI, an app that makes college students' lives easier.">
+  <meta name="description" content="How Roland designed and built TrackAI, an app that makes college students' lives easier, and AI Interview Chat, an AI tool for interview practice.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600&display=swap">
@@ -33,9 +33,9 @@
   <main id="main">
 
     <!-- ===== HERO ===== -->
-    <section class="cs-hero">
+    <section class="cs-hero" id="trackai">
       <div class="wrap stack">
-        <p class="label">Case study &middot; <a href="work.html">Back to all work</a></p>
+        <p class="label">Case study 1 of 2 &middot; <a href="#ai-interview-chat">Jump to AI Interview Chat</a> &middot; <a href="work.html">Back to all work</a></p>
         <h1>TrackAI</h1>
         <p class="tagline">Understand Today. <span class="mark">Ace Tomorrow.</span></p>
         <p class="hero-lede">How I designed and built an app that brings a college student's classes, assignments, grades, and study tools into one place.</p>
@@ -136,6 +136,103 @@
         </div>
       </div>
     </section>
+  <!-- ===== CASE STUDY 2: AI INTERVIEW CHAT ===== -->
+  <section class="cs-hero" id="ai-interview-chat">
+    <div class="wrap stack">
+      <p class="label">Case study 2 of 2 &middot; <a href="#trackai">Back to TrackAI</a> &middot; <a href="work.html">Back to all work</a></p>
+      <h1>AI Interview Chat (AIIC)</h1>
+      <p class="tagline">Practice the interview. <span class="mark">Walk in confident.</span></p>
+      <p class="hero-lede">How I built a conversational AI tool that helps job seekers rehearse interviews, and helps companies screen candidates with their own questions.</p>
+      <div class="btn-row"><a class="btn btn-primary" href="https://aiinterviewchat.dev/" target="_blank" rel="noopener">Visit AI Interview Chat</a></div>
+
+      <figure class="shot">
+        <img src="ai-interview-chat.jpg" alt="AI Interview Chat login screen with the tagline: Prepare for your next job interview with confidence" width="1200" height="833">
+      </figure>
+
+      <dl class="cs-facts">
+        <div><dt>My role</dt><dd>Developer (class project)</dd></div>
+        <div><dt>Platform</dt><dd>Web</dd></div>
+        <div><dt>Tools</dt><dd>Claude AI, Firebase Firestore, Azure</dd></div>
+        <div><dt>Timeline</dt><dd>Oct 2025 &ndash; Present</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ===== AIIC: THE PROBLEM ===== -->
+  <section class="section">
+    <div class="wrap cs-body">
+      <h2>The Problem</h2>
+      <div class="stack">
+        <p>Interviews are stressful, and most job seekers walk in with little real practice. A mock interview usually needs another person who has the time, knows the role, and will give honest feedback. Reading lists of common questions isn't the same as answering them out loud.</p>
+        <p>Companies have the opposite problem: early screening takes hours of recruiter time, and every candidate gets a slightly different conversation.</p>
+        <!-- PLACEHOLDER: add something you heard from real job seekers or recruiters -->
+        <p><span class="todo">Optional: add what you learned from talking to job seekers or recruiters.</span></p>
+        <blockquote class="quote">Job seekers needed a realistic interviewer they could practice with anytime.</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AIIC: THE SOLUTION ===== -->
+  <section class="section">
+    <div class="wrap cs-body">
+      <h2>The Solution</h2>
+      <div class="stack">
+        <p>AI Interview Chat is an AI interviewer you can talk to. It asks questions, listens to your answers, and responds the way a real interviewer would. It serves two kinds of users.</p>
+        <ul class="list-plain">
+          <li><strong>For job seekers:</strong> create an account, hit <em>Start practicing</em>, and run a mock interview with an AI interviewer powered by Claude.</li>
+          <li><strong>For companies:</strong> sign in with Microsoft or Google, build your own interview questions or reuse the practice questions, and review each candidate's session.</li>
+          <li><strong>Pre-assessments:</strong> companies create a code tied to candidate emails; candidates enter their email and code to take the company's interview.</li>
+          <li><strong>Cloud data:</strong> company questions, codes, and sessions are stored in Firebase Firestore.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AIIC: PROCESS ===== -->
+  <section class="section">
+    <div class="wrap stack">
+      <p class="label">Process</p>
+      <h2>How I built it</h2>
+      <p>AIIC started as a class project and grew into a product, built in short Agile sprints like my other projects.</p>
+      <ol class="steps">
+        <li>
+          <h3>Define the experience</h3>
+          <p>Mapped what a good practice interview feels like: clear questions, follow-ups, and a natural back-and-forth.</p>
+        </li>
+        <li>
+          <h3>Build the AI interviewer</h3>
+          <p>Built accounts and the chat, then connected Claude so the interviewer asks questions and responds to each answer.</p>
+        </li>
+        <li>
+          <h3>Add the company side</h3>
+          <p>Added Microsoft and Google sign-in, custom question sets, pre-assessment codes, and session review.</p>
+        </li>
+        <li>
+          <h3>Launch &amp; refine</h3>
+          <p>Put the app on its own domain, aiinterviewchat.dev, and kept improving the design and features.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== AIIC: RESULTS & LESSONS ===== -->
+  <section class="section">
+    <div class="wrap cs-body">
+      <h2>Results &amp; Lessons</h2>
+      <div class="stack">
+        <p>AI Interview Chat is live at aiinterviewchat.dev with a practice mode for job seekers and a company side for screening candidates.</p>
+        <!-- PLACEHOLDER: add real results, e.g. number of users, feedback, or companies using it -->
+        <p><span class="todo">Add results: users, feedback, or companies using it.</span></p>
+        <!-- PLACEHOLDER: add 1-2 lessons in your own words, e.g. prompting the AI interviewer or designing for two audiences -->
+        <p><span class="todo">Add 1&ndash;2 lessons you learned building AIIC.</span></p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="contact.html">Talk to me about AI Interview Chat</a>
+          <a class="btn" href="work.html">Back to all work</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   </main>
 
   <!-- ===== FOOTER (keep identical on every page) ===== -->
